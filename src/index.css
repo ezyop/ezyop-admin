@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Hide scrollbar for webkit browsers */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Firefox */
+.scrollbar-hide {
+  scrollbar-width: none;
+}
+
+body {
+  overflow-y: hidden;
+}
